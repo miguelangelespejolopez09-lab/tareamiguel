@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="estilos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="indexdepag.html">Mi Web</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="indexdepag.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="contactos.html">Contactos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="catalogo.html">Catálogo</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- TITULO -->
+<div class="container mt-5 text-center">
+    <h1>Contáctanos</h1>
+    <p class="lead">Estamos para ayudarte</p>
+</div>
+
+<!-- INFORMACION -->
+<div class="container mt-4">
+    <div class="row">
+
+        <!-- CONTACTO -->
+        <div class="col-md-6">
+            <h4>Información de Contacto</h4>
+            <p>📞 Teléfono: 77279782</p>     
+            <p>📧 Email: miguelangelespejolopez09@gmail.com</p>
+            <p>📍 Dirección: La Paz, Bolivia</p>
+        </div>
+
+        <!-- PAGOS -->
+        <div class="col-md-6">
+            <h4>Formas de Pago</h4>
+            <ul class="list-group">
+                <li class="list-group-item">💵 Efectivo</li>
+                <li class="list-group-item">📲 Transferencia bancaria</li>
+                <li class="list-group-item">💰 QR</li>
+            </ul>
+        </div>
+
+    </div>
+</div>
+
+<!-- FORMULARIO -->
+<div class="container mt-5">
+    <h3 class="text-center mb-4">Envíanos tus datos</h3>
+
+    <form>
+        <div class="row">
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Nombre</label>
+                <input type="text" class="form-control" placeholder="Ingresa tu nombre" required>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Apellido</label>
+                <input type="text" class="form-control" placeholder="Ingresa tu apellido" required>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Correo</label>
+                <input type="email" class="form-control" placeholder="Ingresa tu correo" required>
+            </div>
+
+            <div class="col-md-6 mb-3">
+                <label class="form-label">Teléfono</label>
+                <input type="text" class="form-control" placeholder="Ingresa tu número" required>
+            </div>
+
+            <div class="col-12 mb-3">
+                <label class="form-label">Mensaje</label>
+                <textarea class="form-control" rows="4" placeholder="Escribe tu mensaje"></textarea>
+            </div>
+
+            <div class="col-12 text-center">
+                <button type="submit" class="btn btn-primary">Enviar</button>
+            </div>
+
+        </div>
+    </form>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-4 mt-5">
+    <p>© 2026 MI ESTILO</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
